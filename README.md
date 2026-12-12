@@ -1,9 +1,7 @@
-# vault_exporter
+# spring-boot-starter-acme
 
-**Security research placeholder.**
+This repository is being reconstructed.
 
-This repository URL is referenced by an official vendor page: https://grafana.com/blog/everything-you-need-to-know-about-monitoring-mixins/
+If you arrived here from developer.okta.com, note that the original project has moved to https://github.com/runabol/spring-boot-starter-acme
 
-The original GitHub namespace  was re-registered solely to demonstrate
-broken-link/namespace hijacking and will be transferred or removed upon request.
-Nothing malicious is hosted here.
+(Neutral security-research placeholder.)
